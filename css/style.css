@@ -437,8 +437,7 @@ section p + p {
   margin-bottom: 1.2rem;
 }
 
-.check-list,
-.location-list {
+.check-list {
   list-style: none;
 }
 
@@ -454,47 +453,6 @@ section p + p {
   left: 0;
   color: var(--green);
   font-weight: 700;
-}
-
-.location-list li {
-  padding: 1rem 0;
-  border-bottom: 1px solid var(--beige);
-  display: flex;
-  gap: 0.9rem;
-  align-items: flex-start;
-}
-
-.gym-logo {
-  width: 28px;
-  height: 28px;
-  border-radius: 6px;
-  flex-shrink: 0;
-  margin-top: 0.2rem;
-}
-
-.location-list a {
-  font-size: 0.88rem;
-}
-
-.location-list li:last-child {
-  border-bottom: none;
-}
-
-.location-list strong {
-  display: block;
-  color: var(--green-deep);
-}
-
-.location-list span {
-  color: var(--ink-soft);
-  font-size: 0.95rem;
-}
-
-.panel-note {
-  margin-top: 1.2rem;
-  font-size: 0.88rem;
-  color: var(--ink-soft);
-  font-style: italic;
 }
 
 #about .btn {
@@ -705,61 +663,6 @@ section p + p {
     grid-template-columns: 1fr;
     max-width: 480px;
   }
-}
-
-/* ===== Locations map ===== */
-.map-block {
-  margin-top: 2.5rem;
-}
-
-.gym-map {
-  height: 380px;
-  border-radius: var(--radius);
-  border: 1px solid var(--beige-deep);
-  box-shadow: var(--shadow);
-  z-index: 0;
-}
-
-.gym-pin-wrap {
-  background: none;
-  border: none;
-}
-
-.gym-pin {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: var(--white);
-  border: 2px solid var(--green);
-  box-shadow: 0 3px 10px rgba(40, 60, 40, 0.3);
-  display: grid;
-  place-items: center;
-}
-
-.gym-pin img {
-  width: 28px;
-  height: 28px;
-  border-radius: 4px;
-}
-
-.gym-pin-tip {
-  width: 0;
-  height: 0;
-  margin: -2px auto 0;
-  border-left: 7px solid transparent;
-  border-right: 7px solid transparent;
-  border-top: 10px solid var(--green);
-}
-
-.gym-popup {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  font-family: var(--font-body);
-}
-
-.gym-popup strong {
-  color: var(--green-deep);
 }
 
 /* ===== Contact form ===== */

@@ -9,7 +9,6 @@ window.SiteContent = {
       { text: "About", href: "index.html#about" },
       { text: "How It Works", href: "index.html#journey" },
       { text: "Online Coaching", href: "index.html#online-coaching" },
-      { text: "Personal Training", href: "index.html#personal-training" },
       { text: "Calculator", href: "calculator.html" },
       { text: "Shop", href: "store.html" },
       { text: "Contact", href: "mailto:info@raminta.coach" }
@@ -19,7 +18,7 @@ window.SiteContent = {
     brandMark: "R",
     brandName: "Raminta",
     brandEmphasis: "Coaching",
-    tagline: "Online fitness & nutrition coach. Personal trainer in Welwyn Garden City, Hertfordshire.",
+    tagline: "Online fitness & nutrition coach, based in Welwyn Garden City, Hertfordshire.",
     contact: {
       email: "info@raminta.coach",
       location: "Welwyn Garden City, Hertfordshire, UK"
@@ -33,9 +32,7 @@ window.SiteContent = {
     coachingLinks: [
       { text: "Coaching Plans (Hubfit)", href: "https://app.hubfit.com/plans/688387865c56841b3dd9c6ea", external: true },
       { text: "Online Coaching", href: "index.html#online-coaching" },
-      { text: "Personal Training WGC", href: "index.html#personal-training" },
-      { text: "Shop \u2014 Raminta\u2019s Picks", href: "store.html" },
-      { text: "Client Portal (beta)", href: "client.html" }
+      { text: "Shop \u2014 Raminta\u2019s Picks", href: "store.html" }
     ],
     copyrightYear: "2026",
     poweredBy: { name: "Alec Doran-Twyford (Alectronic\u2122)", href: "https://alec.today/" }
@@ -60,8 +57,6 @@ window.SiteContent = {
       ],
       interestOptions: [
         "Online Coaching",
-        "Personal Training (Welwyn Garden City)",
-        "Online Coaching + Personal Training",
         "Just curious / not sure yet"
       ],
       submitText: "Send to Raminta \u2192",
@@ -71,9 +66,9 @@ window.SiteContent = {
       successText: "Raminta will be in touch shortly."
     },
     hero: {
-      eyebrow: "Online Coaching &middot; Welwyn Garden City &middot; Hertfordshire",
+      eyebrow: "Online Coaching &middot; Based in Welwyn Garden City, UK",
       h1: "Online Fitness &amp; Nutrition Coach<br><span class=\"accent\">Helping You Lose Fat, Not Muscle</span>",
-      lead: "Personalised training and real nutrition science &mdash; for anyone rebuilding strength after falling off, or navigating a GLP-1 journey the right way. Local to Welwyn Garden City? Add in-person personal training too.",
+      lead: "Personalised training and real nutrition science &mdash; for anyone rebuilding strength after falling off, or navigating a GLP-1 journey the right way.",
       ctaPrimary: { text: "View Coaching Plans", href: "https://app.hubfit.com/plans/688387865c56841b3dd9c6ea", trackLabel: "View Coaching Plans — hero" },
       ctaSecondary: { text: "Book a Free Consultation", href: "mailto:info@raminta.coach", trackLabel: "Book a Free Consultation — hero" },
       points: ["No strict diets", "Plans built around your schedule", "Message your coach anytime"],
@@ -86,7 +81,7 @@ window.SiteContent = {
       paragraphs: [
         "Trying to lose weight, but ending up smaller and softer instead of leaner and stronger? You're not doing anything wrong — you're just missing the plan that protects your muscle while the fat comes off. That's exactly what I coach.",
         "I help you rebuild strength, fix your nutrition, and lose fat properly — built around your real life, whether you're training naturally or navigating a GLP-1 journey.",
-        "Coaching is mainly online: a personalised plan in my app, regular check-ins so you're never doing this alone, and nutrition built around eating enough — not another restrictive diet. In-person sessions are also available in Welwyn Garden City, spaces limited.",
+        "Coaching is 100% online: a personalised plan in my app, regular check-ins so you're never doing this alone, and nutrition built around eating enough — not another restrictive diet.",
         "Lose the fat. Keep the strength. Feel in control of your body again."
       ],
       socialLink: { text: "Follow my journey on Instagram", href: "https://www.instagram.com/ramintacoaching/" },
@@ -124,20 +119,6 @@ window.SiteContent = {
         { svgPath: "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 8v4l3 3\"/>", title: "Daily Accountability", desc: "App tracking and full access to message me anytime — questions, struggles, or wins. Support every day, not just once a week." }
       ],
       cta: { text: "Start Online Coaching", href: "https://app.hubfit.com/plans/688387865c56841b3dd9c6ea" }
-    },
-    personalTraining: {
-      eyebrow: "Local Add-on",
-      title: "Personal Trainer in Welwyn Garden City",
-      paragraphs: [
-        "<strong>Do you offer in-person sessions?</strong><br>Yes, in Welwyn Garden City &mdash; currently by application only.",
-        "For clients who want hands-on technique coaching or simply train better with someone beside them, I offer limited spaces at Norton Gym and Anytime Fitness as an add-on to online coaching."
-      ],
-      cta: { text: "Enquire About PT Sessions", href: "mailto:info@raminta.coach?subject=Personal%20Training%20in%20Welwyn%20Garden%20City", trackLabel: "Enquire About PT Sessions" },
-      gymLocations: [
-        { name: "Norton Gym", logo: "assets/norton-gym.png", address: "26–28 Hyde Way, Welwyn Garden City AL7 3UQ", mapUrl: "https://www.google.com/maps/search/?api=1&amp;query=Norton+Gym+26-28+Hyde+Way+Welwyn+Garden+City+AL7+3UQ" },
-        { name: "Anytime Fitness", logo: "assets/anytime-fitness.png", address: "Welwyn Garden City", mapUrl: "https://www.google.com/maps/search/?api=1&amp;query=Anytime+Fitness+Welwyn+Garden+City" }
-      ],
-      panelNote: "Currently by application only, with limited spaces available."
     },
     /* newsletter: {
       eyebrow: "Newsletter",
@@ -195,7 +176,7 @@ window.SiteContent = {
         { q: "What if I've never trained before?", a: "That's fine — your plan is built around where you're starting from, not where anyone else is." },
         { q: "How is this different from a generic app?", a: "An app can't tell when you're under-eating, over-training, or stuck. I can — and I adjust your plan as we go, not on a fixed script." },
         { q: "What if I'm not on a GLP-1?", a: "This coaching works whether you're on a GLP-1 or losing fat the natural way — the same principles (protein, progressive overload, real accountability) apply either way." },
-        { q: "Do you offer in-person sessions?", a: "Yes, in Welwyn Garden City — currently by application only, with very limited availability." }
+        { q: "Do you offer in-person sessions?", a: "Coaching is currently online-only — which means you get full training, nutrition, and messaging support wherever you train, gym or home." }
       ],
       disclaimer: "<strong>Medical disclaimer</strong><br>I provide fitness and nutrition coaching only — not medical advice. I don't diagnose conditions or manage medications, including GLP-1s. Always consult your GP or prescriber before starting or changing any exercise program or medication."
     },
@@ -561,14 +542,14 @@ window.SiteContent = {
   gymGuide: {
     eyebrow: "Client guide · unlisted",
     title: "Where to train in Welwyn Garden City",
-    intro: "Anytime Fitness WGC closes on 30 November 2026. This page compares the local gyms so you can pick what suits you. Prices were checked on 21 and 22 November 2026 from each gym's own site; anything marked \"ask\" isn't published, so ring or email them before you sign up.",
-    asOf: "23 November 2026",
+    intro: "Anytime Fitness WGC closed on 30 November 2026. This page compares the local gyms so you can pick what suits you. Prices were checked on 21 and 22 November 2026 from each gym's own site; anything marked \"ask\" isn't published, so ring or email them before you sign up.",
+    asOf: "24 November 2026",
     refundEmail: {
       label: "Email Anytime for a refund",
       note: "Opens a ready-made email to Anytime's head office. Fill in the blanks and send.",
       to: "anytimefitnessqueries@scoffs-group.co.uk",
       subject: "Refund request, Anytime Fitness Welwyn Garden City closure",
-      body: "Hi,\n\nAnytime Fitness Welwyn Garden City closes on 30 November 2026, so I'd like a refund for the unused part of my membership.\n\nFull name: \nMembership number: \nEmail on my account: \nHow I pay (monthly, or upfront for the year): \nAmount and date of my last payment: \nRefund I'm asking for: \n\nPlease refund it to the card I paid with. Can you also confirm by email that my membership is cancelled, that no more payments will be taken, and when the refund has been processed?\n\nThanks,\n"
+      body: "Hi,\n\nAnytime Fitness Welwyn Garden City closed on 30 November 2026, so I'd like a refund for the unused part of my membership.\n\nFull name: \nMembership number: \nEmail on my account: \nHow I pay (monthly, or upfront for the year): \nAmount and date of my last payment: \nRefund I'm asking for: \n\nPlease refund it to the card I paid with. Can you also confirm by email that my membership is cancelled, that no more payments will be taken, and when the refund has been processed?\n\nThanks,\n"
     },
     coaching: {
       title: "Prefer a plan to follow?",

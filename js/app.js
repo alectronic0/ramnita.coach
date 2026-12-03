@@ -232,44 +232,6 @@ function renderOnlineCoaching(d) {
     </section>`;
 }
 
-function renderPersonalTraining(d) {
-  return `
-    <section class="section section-tinted" id="personal-training">
-      <div class="container grid-2">
-        <div class="reveal">
-          <p class="eyebrow">${d.eyebrow}</p>
-          <h2>${d.title}</h2>
-          ${d.paragraphs.map(p => `<p>\n            ${p}\n          </p>`).join('\n          ')}
-          <a class="btn btn-primary" href="${d.cta.href}" data-track="contact_click" data-track-label="${d.cta.trackLabel}">${d.cta.text}</a>
-        </div>
-        <div class="about-panel reveal">
-          <h3>Where we train</h3>
-          <ul class="location-list">
-            ${d.gymLocations.map(gym => `
-            <li>
-              <img class="gym-logo" src="${gym.logo}" alt="${gym.name} logo" width="28" height="28">
-              <div>
-                <strong>${gym.name}</strong>
-                <span>${gym.address}</span>
-                <a href="${gym.mapUrl}" target="_blank" rel="noopener">Open in Google Maps</a>
-              </div>
-            </li>`).join('')}
-          </ul>
-          <p class="panel-note">${d.panelNote}</p>
-        </div>
-      </div>
-      <div class="container map-block reveal">
-        <div id="gym-map" class="gym-map" aria-label="Map of training locations in Welwyn Garden City"></div>
-        <noscript>
-          <p>Enable JavaScript to see the map, or open the locations directly:
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Norton+Gym+26-28+Hyde+Way+Welwyn+Garden+City+AL7+3UQ">Norton Gym</a> &middot;
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Anytime+Fitness+Welwyn+Garden+City">Anytime Fitness Welwyn Garden City</a>
-          </p>
-        </noscript>
-      </div>
-    </section>`;
-}
-
 function renderNewsletter(d) {
   return `
     <section class="section" id="newsletter">
@@ -489,7 +451,6 @@ function renderStart(d) {
       about: renderAbout,
       journey: renderJourney,
       onlineCoaching: renderOnlineCoaching,
-      personalTraining: renderPersonalTraining,
       newsletter: renderNewsletter,
       testimonials: renderTestimonials,
       different: renderDifferent,
@@ -1619,84 +1580,6 @@ document.addEventListener('DOMContentLoaded', () => {
 })();
 
   })();
-});
-
-
-/* ==========================================
-   Training Locations Map
-   ========================================== */
-
-document.addEventListener('DOMContentLoaded', () => {
-// Training-locations map (Leaflet + OpenStreetMap tiles)
-//
-// ⚠️ COORDINATES: lat/lng below are best estimates — nudge them if a pin
-// sits slightly off. Get exact values from Google Maps: right-click the
-// spot → the first menu row shows "lat, lng" (click to copy).
-const GYM_LOCATIONS = [
-  {
-    name: 'Norton Gym',
-    address: '26–28 Hyde Way, Welwyn Garden City AL7 3UQ',
-    lat: 51.7999,
-    lng: -0.195,
-    icon: 'assets/norton-gym.png',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Norton+Gym+26-28+Hyde+Way+Welwyn+Garden+City+AL7+3UQ',
-  },
-  {
-    name: 'Anytime Fitness',
-    address: 'Welwyn Garden City',
-    lat: 51.8025,
-    lng: -0.2055,
-    icon: 'assets/anytime-fitness.png',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Anytime+Fitness+Welwyn+Garden+City',
-  },
-];
-
-const mapEl = document.getElementById('gym-map');
-
-if (mapEl && typeof L !== 'undefined') {
-  const map = L.map(mapEl, { scrollWheelZoom: false });
-
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  }).addTo(map);
-
-  const bounds = [];
-
-  GYM_LOCATIONS.forEach((gym) => {
-    const icon = L.divIcon({
-      className: 'gym-pin-wrap',
-      html: `<div class="gym-pin"><img src="${gym.icon}" alt=""></div><div class="gym-pin-tip"></div>`,
-      iconSize: [44, 54],
-      iconAnchor: [22, 54],
-      popupAnchor: [0, -50],
-    });
-
-    const marker = L.marker([gym.lat, gym.lng], { icon, title: gym.name }).addTo(map);
-
-    // Popup content built with DOM APIs (no HTML string interpolation)
-    const popup = document.createElement('div');
-    popup.className = 'gym-popup';
-    const strong = document.createElement('strong');
-    strong.textContent = gym.name;
-    const addr = document.createElement('span');
-    addr.textContent = gym.address;
-    const link = document.createElement('a');
-    link.href = gym.mapsUrl;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = 'Open in Google Maps';
-    popup.append(strong, addr, link);
-
-    marker.bindPopup(popup);
-    bounds.push([gym.lat, gym.lng]);
-  });
-
-  map.fitBounds(bounds, { padding: [60, 60], maxZoom: 15 });
-}
-
 });
 
 

@@ -1,7 +1,22 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<!-- Google tag (gtag.js) -->
+  <!-- Consent Mode Defaults -->
+  <script data-cookieconsent="ignore">
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'functionality_storage': 'denied',
+      'personalization_storage': 'denied',
+      'security_storage': 'granted',
+    });
+  </script>
+
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQ0MHBRBWW"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,7 +40,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20260806">
+  <script src="js/cookie.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261202a">
   <style>
     .main-404 {
       min-height: 70dvh;
@@ -98,7 +114,7 @@
   </main>
 
   <!-- Footer injected by app.js -->
-  <script src="js/content.js" defer></script>
-  <script src="js/app.js?v=20260806" defer></script>
+  <script src="js/content.js?v=20261202a" defer></script>
+  <script src="js/app.js?v=20261202a" defer></script>
 </body>
 </html>
